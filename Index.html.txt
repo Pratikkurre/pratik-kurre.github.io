@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratik Kurre | BCA Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            border-bottom: 2px solid #1f2937;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            color: #1f2937;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .skills span {
+            display: inline-block;
+            background: #e5e7eb;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 6px;
+            font-size: 14px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1f2937;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pratik Kurre</h1>
+    <p>BCA Student | Aspiring Software Developer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a Bachelor of Computer Applications (BCA) student at
+        <strong>Amity University Chhattisgarh</strong>. I have a strong interest
+        in programming and software development, and I am continuously learning
+        to improve my technical and problem-solving skills.
+    </p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <ul>
+        <li><strong>BCA</strong> – Amity University Chhattisgarh (Pursuing)</li>
+        <li><strong>Class 12</strong> – Completed</li>
+        <li><strong>Class 10</strong> – Completed</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>C++</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Basic Programming Concepts</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <ul>
+        <li>
+            <strong>Student Management System</strong><br>
+            Developed a basic console-based project using C++ to manage student records.
+        </li>
+        <li>
+            <strong>Python Mini Projects</strong><br>
+            Created small Python programs for practice and problem-solving.
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Career Objective</h2>
+    <p>
+        To secure an entry-level position or internship where I can apply my
+        programming skills, gain industry experience, and grow as a software professional.
+    </p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> yourname@email.com</p>
+    <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+    <p><strong>Location:</strong> Chhattisgarh, India</p>
+</section>
+
+<footer>
+    <p>© 2026 Pratik Kurre | BCA Student Portfolio</p>
+</footer>
+
+</body>
+</html>
